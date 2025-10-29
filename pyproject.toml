@@ -1,0 +1,16 @@
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ais-vessel-traf-sim"
+version = "0.2.0"
+description = "AIS vessel traffic simulator"
+authors = [{name="Your Name", email="you@example.com"}]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+ais-sim = "ais_vessel_traf_sim.main:main"
